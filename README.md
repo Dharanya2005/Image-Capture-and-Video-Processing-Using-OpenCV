@@ -47,7 +47,7 @@ Resize the frame and rotate it using OpenCV functions, then display the processe
 
 ### Register No:
 212223230044 
-
+```
 import cv2
 import matplotlib.pyplot as plt
 from IPython.display import clear_output
@@ -107,7 +107,7 @@ for i in range(50):
     time.sleep(0.05)
 
 cap.release()
-
+```
 ---
 
 ## Output
